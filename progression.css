@@ -1,0 +1,24 @@
+#collectionHub { margin-top: 16px; }
+.collection-tabs { display: grid; grid-template-columns: 1fr 1fr 1.3fr 1fr; gap: 3px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.collection-tabs button { min-height: 44px; padding: 0 2px; color: var(--muted); border-bottom: 2px solid transparent; font-size: 14px; }
+.collection-tabs button[aria-pressed="true"] { border-color: var(--red); color: var(--red); font-weight: 700; }
+.collection-level { display: flex; align-items: center; gap: 22px; border-bottom: 1px solid var(--line); padding: 15px 0 20px; }
+.collection-level strong { font: 40px/1 Georgia,serif; color: var(--red); white-space: nowrap; }
+.collection-level small { font: italic 18px Georgia,serif; }
+.collection-level > div { flex: 1; }
+.collection-level b { display: block; margin-bottom: 5px; font: 14px/1.5 var(--serif); }
+.collection-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding: 12px 0; }
+.collection-row > div { min-width: 0; }
+.collection-row strong { font: 700 18px/1.45 var(--serif); color: var(--ink); overflow-wrap: anywhere; }
+.dialog-inner .collection-row p, .dialog-inner .collection-foot, .dialog-inner .collection-odds p { margin: 4px 0; font: 13px/1.65 var(--sans); color: var(--muted); }
+.collection-action { min-height: 42px; padding: 6px 10px; border: 1px solid #a19678; border-radius: 3px; color: #534a33; font: 13px/1.4 var(--sans); flex-shrink: 0; }
+.collection-action:enabled:hover { background: #e9e1cc; }
+.collection-action:disabled { color: #726d5e; background: transparent; border-color: #d7d1c3; cursor: default; }
+.dialog-inner .collection-empty { margin: 24px 0 16px; }
+.dialog-inner .collection-foot { margin: 12px 0; }
+.dialog-inner .collection-notice { border-left: 3px solid var(--red); padding: 4px 9px; margin: 10px 0; color: var(--ink); font-size: 13px; }
+.collection-select { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 8px 0; color: var(--muted); font: 13px var(--sans); }
+.collection-select select { min-height: 42px; width: 69%; min-width: 0; padding: 5px 8px; color: var(--ink); background: #fffaf0; border: 1px solid #bbb09b; font: inherit; }
+.collection-odds { margin: 0 0 10px; padding: 3px 0; }
+.collection-odds summary { width: fit-content; padding: 8px 0; cursor: pointer; font: 13px/1.6 var(--sans); color: #675b41; }
+#collectionHub :focus-visible { outline: 2px solid #866337; outline-offset: 2px; }
